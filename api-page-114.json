@@ -1,0 +1,9 @@
+{
+  "title": "getOrderStatus válasz",
+  "url": "https://unas.hu/tudastar/api/megrendeles-statuszok-getOrderStatus-valasz",
+  "category": "API",
+  "breadcrumbs": [],
+  "html": "\n                                                                                                                        <div class=\"blog-title\"><h1 class=\"text-title-1\">getOrderStatus válasz</h1></div>\n                                                                                                                                                <div class=\"clearfix\"></div>\n                                                \n                                                    <div class=\"blog-text text-flow\">\n                                A getOrderStatus kérésre kapott válasz adatainak és azok struktúrális felépítésének leírása a kapcsolódó <a class=\"color-primary font-weight-bold underline\" href=\"https://unas.hu/tudastar/api/megrendeles-statuszok-adatszerkezet\">Adatszerkezet</a> menüpontban található.                                                                <div class=\"clearfix\"></div>\n                            </div>\n                                                ",
+  "text": "getOrderStatus válasz A getOrderStatus kérésre kapott válasz adatainak és azok struktúrális felépítésének leírása a kapcsolódó Adatszerkezet menüpontban található.",
+  "timestamp": "2025-09-17T08:02:09.845Z"
+}

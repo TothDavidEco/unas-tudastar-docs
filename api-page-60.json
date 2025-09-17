@@ -1,0 +1,9 @@
+{
+  "title": "checkCustomer válasz",
+  "url": "https://unas.hu/tudastar/api/vasarlok-checkCustomer-valasz",
+  "category": "API",
+  "breadcrumbs": [],
+  "html": "\n                                                                                                                        <div class=\"blog-title\"><h1 class=\"text-title-1\">checkCustomer válasz</h1></div>\n                                                                                                                                                <div class=\"clearfix\"></div>\n                                                \n                                                    <div class=\"blog-text text-flow\">\n                                <h3>Result <code class=\"badge badge-type\">boolean</code></h3>\n<p>Sikeres válasz esetén <code>true</code>, sikertelen vagy nem létező felhasználói fiók esetén <code>false</code> érték.</p>                                                                <div class=\"clearfix\"></div>\n                            </div>\n                                                ",
+  "text": "checkCustomer válasz Result boolean Sikeres válasz esetén true, sikertelen vagy nem létező felhasználói fiók esetén false érték.",
+  "timestamp": "2025-09-17T08:00:06.716Z"
+}

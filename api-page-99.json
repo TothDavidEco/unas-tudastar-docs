@@ -1,0 +1,9 @@
+{
+  "title": "getStorage válasz",
+  "url": "https://unas.hu/tudastar/api/fajlok-mappak-getStorage-valasz",
+  "category": "API",
+  "breadcrumbs": [],
+  "html": "\n                                                                                                                        <div class=\"blog-title\"><h1 class=\"text-title-1\">getStorage válasz</h1></div>\n                                                                                                                                                <div class=\"clearfix\"></div>\n                                                \n                                                    <div class=\"blog-text text-flow\">\n                                A getStorage kérésre kapott válasz adatainak és azok strukturális felépítésének leírása a kapcsolódó <a class=\"color-primary font-weight-bold underline\" href=\"https://unas.hu/tudastar/api/fajlok-mappak-adatszerkezet\">Adatszerkezet</a> menüpontban található.                                                                <div class=\"clearfix\"></div>\n                            </div>\n                                                ",
+  "text": "getStorage válasz A getStorage kérésre kapott válasz adatainak és azok strukturális felépítésének leírása a kapcsolódó Adatszerkezet menüpontban található.",
+  "timestamp": "2025-09-17T08:01:35.366Z"
+}

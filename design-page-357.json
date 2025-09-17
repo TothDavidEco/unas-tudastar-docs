@@ -1,0 +1,9 @@
+{
+  "title": "Chat box",
+  "url": "https://unas.hu/tudastar/design/chat-box",
+  "category": "Design",
+  "breadcrumbs": [],
+  "html": "\n                                                                                                                        <div class=\"blog-title\"><h1 class=\"text-title-1\">Chat box</h1></div>\n                                                                                                                                                <div class=\"clearfix\"></div>\n                                                \n                                                    <div class=\"blog-text text-flow\">\n                                Az áruházban bekapcsolt chat alkalmazásokhoz tartozó, HTML elemeket tartalmazó box. Chat funkciót a <span class=\"color-secondary\">Beállítások / Külső kapcsolatok / Chat a látogatóval</span> menüpont alatt tudsz bekapcsolni az áruházban.<br>\n\n<div class=\"file-name-section\">A sablonhoz tartozó fájl: <b>box_chat_1.html</b></div>\n\n<h2 class=\"kbpagenav-title\" id=\"kbpagenav-content\">content</h2>\nA chat-hez tartozó HTML tartalmat adja vissza.<br>\n<pre><code class=\"language-twig\">{{ content }}</code></pre>\n<br>\n                                                                <div class=\"clearfix\"></div>\n                            </div>\n                                                ",
+  "text": "Chat box Az áruházban bekapcsolt chat alkalmazásokhoz tartozó, HTML elemeket tartalmazó box. Chat funkciót a Beállítások / Külső kapcsolatok / Chat a látogatóval menüpont alatt tudsz bekapcsolni az áruházban. A sablonhoz tartozó fájl: box_chat_1.html content A chat-hez tartozó HTML tartalmat adja vissza. {{ content }}",
+  "timestamp": "2025-09-17T08:11:27.606Z"
+}

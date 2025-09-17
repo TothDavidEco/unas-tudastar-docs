@@ -1,0 +1,9 @@
+{
+  "title": "getScriptTag kérés",
+  "url": "https://unas.hu/tudastar/api/scriptek-getScriptTag-keres",
+  "category": "API",
+  "breadcrumbs": [],
+  "html": "\n                                                                                                                        <div class=\"blog-title\"><h1 class=\"text-title-1\">getScriptTag kérés</h1></div>\n                                                                                                                                                <div class=\"clearfix\"></div>\n                                                \n                                                    <div class=\"blog-text text-flow\">\n                                <p>getScriptTag kérésben listázhatod az áruházban már meglévő scripteket. A kérés válasz formátumáról az <a class=\"color-primary font-weight-bold underline\" href=\"https://unas.hu/tudastar/api/scriptek-adatszerkezet\">adatszerkezet</a> fejezetben olvashatsz.</p>\n\n<h2 class=\"kbpagenav-title\" id=\"kbpagenav-id\">Id &nbsp; <code class=\"badge badge-type\">integer</code></h2>\n<p>A script egyedi azonosítója.</p>                                                                <div class=\"clearfix\"></div>\n                            </div>\n                                                ",
+  "text": "getScriptTag kérés getScriptTag kérésben listázhatod az áruházban már meglévő scripteket. A kérés válasz formátumáról az adatszerkezet fejezetben olvashatsz. Id integer A script egyedi azonosítója.",
+  "timestamp": "2025-09-17T08:00:45.173Z"
+}

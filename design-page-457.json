@@ -1,0 +1,9 @@
+{
+  "title": "getOrder válasz",
+  "url": "https://unas.hu/tudastar/design/js-api-order-response",
+  "category": "Design",
+  "breadcrumbs": [],
+  "html": "\n                                                                                                                        <div class=\"blog-title\"><h1 class=\"text-title-1\">getOrder válasz</h1></div>\n                                                                                                                                                <div class=\"clearfix\"></div>\n                                                \n                                                    <div class=\"blog-text text-flow\">\n                                A getOrder kérésre kapott válasz adatainak és azok strukturális felépítésének leírása az API dokumentáció kapcsolódó <a class=\"color-primary font-weight-bold underline\" href=\"https://unas.hu/_dev-prod-kp/tudastar/api/megrendelesek-adatszerkezet\">Adatszerkezet</a> menüpontjában található.                                                                <div class=\"clearfix\"></div>\n                            </div>\n                                                ",
+  "text": "getOrder válasz A getOrder kérésre kapott válasz adatainak és azok strukturális felépítésének leírása az API dokumentáció kapcsolódó Adatszerkezet menüpontjában található.",
+  "timestamp": "2025-09-17T08:15:22.174Z"
+}

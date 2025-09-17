@@ -1,0 +1,9 @@
+{
+  "title": "getCustomer válasz",
+  "url": "https://unas.hu/tudastar/design/js-api-customer-response",
+  "category": "Design",
+  "breadcrumbs": [],
+  "html": "\n                                                                                                                        <div class=\"blog-title\"><h1 class=\"text-title-1\">getCustomer válasz</h1></div>\n                                                                                                                                                <div class=\"clearfix\"></div>\n                                                \n                                                    <div class=\"blog-text text-flow\">\n                                A getCustomer kérésre kapott válasz adatainak és azok strukturális felépítésének leírása az API dokumentáció kapcsolódó <a class=\"color-primary font-weight-bold underline\" href=\"https://unas.hu/_dev-prod-kp/tudastar/api/vasarlok-adatszerkezet\">Adatszerkezet</a> menüpontjában található.                                                                <div class=\"clearfix\"></div>\n                            </div>\n                                                ",
+  "text": "getCustomer válasz A getCustomer kérésre kapott válasz adatainak és azok strukturális felépítésének leírása az API dokumentáció kapcsolódó Adatszerkezet menüpontjában található.",
+  "timestamp": "2025-09-17T08:15:35.765Z"
+}

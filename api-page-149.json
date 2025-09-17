@@ -1,0 +1,9 @@
+{
+  "title": "getDeliveryPointGroup válasz",
+  "url": "https://unas.hu/tudastar/api/atveteli-pont-csoportok-getDeliveryPointGroup-valasz",
+  "category": "API",
+  "breadcrumbs": [],
+  "html": "\n                                                                                                                        <div class=\"blog-title\"><h1 class=\"text-title-1\">getDeliveryPointGroup válasz</h1></div>\n                                                                                                                                                <div class=\"clearfix\"></div>\n                                                \n                                                    <div class=\"blog-text text-flow\">\n                                A getDeliveryPointGroup kérésre kapott válasz adatainak és azok strukturális felépítésének leírása a kapcsolódó <a class=\"color-primary font-weight-bold underline\" href=\"https://unas.hu/tudastar/api/atveteli-pont-csoportok-adatszerkezet\">Adatszerkezet</a> menüpontban található.                                                                <div class=\"clearfix\"></div>\n                            </div>\n                                                ",
+  "text": "getDeliveryPointGroup válasz A getDeliveryPointGroup kérésre kapott válasz adatainak és azok strukturális felépítésének leírása a kapcsolódó Adatszerkezet menüpontban található.",
+  "timestamp": "2025-09-17T08:03:29.569Z"
+}

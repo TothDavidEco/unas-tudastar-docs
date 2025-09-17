@@ -1,0 +1,9 @@
+{
+  "title": "Megrendelés",
+  "url": "https://unas.hu/tudastar/design/js-api-order",
+  "category": "Design",
+  "breadcrumbs": [],
+  "html": "\n                                                                                                                        <div class=\"blog-title\"><h1 class=\"text-title-1\">Megrendelés</h1></div>\n                                                                                                                                                <div class=\"clearfix\"></div>\n                                                \n                                                    <div class=\"blog-text text-flow\">\n                                <p>A JavaScript API segítségével lehetőségünk nyílik futásidőben programozottan lekérni az utolsó megrendelés adatait, amelyet JSON formátumban kapunk meg, hogy azt feldolgozva különböző egyedi logikákat és funkciókat hozhassunk létre.</p>\n<p>Ezeket az adatokat jellemzően a megrendelés leadása után közvetlenül szokás felhasználni különböző marketing eszközök folyamataihoz.</p>                                                                <div class=\"clearfix\"></div>\n                            </div>\n                                                ",
+  "text": "Megrendelés A JavaScript API segítségével lehetőségünk nyílik futásidőben programozottan lekérni az utolsó megrendelés adatait, amelyet JSON formátumban kapunk meg, hogy azt feldolgozva különböző egyedi logikákat és funkciókat hozhassunk létre. Ezeket az adatokat jellemzően a megrendelés leadása után közvetlenül szokás felhasználni különböző marketing eszközök folyamataihoz.",
+  "timestamp": "2025-09-17T08:15:17.668Z"
+}
